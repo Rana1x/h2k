@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Added a configurable copy action to login dialogs so raw sign-in URLs can be copied without selecting wrapped text ([#643](https://github.com/PrimeIntellect-ai/prime-agent/issues/643)).
+
 ## [0.7.0] - 2026-08-05
 
 ### Breaking Changes
